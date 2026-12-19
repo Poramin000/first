@@ -2,3 +2,4 @@
 
 1. สมชาย - Developer
 2. สมหญิง - QA
+3. วิชัย - Designer
